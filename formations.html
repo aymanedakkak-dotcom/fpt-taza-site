@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FPT Taza - Formations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+        }
+
+        /* Menu de navigation */
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 0;
+            margin-bottom: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* Titre principal */
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        /* Tableau des formations */
+        table {
+            border-collapse: collapse;
+            width: 90%;
+            margin: 0 auto 30px;
+        }
+
+        caption {
+            caption-side: top;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f0f0f0;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Pied de page */
+        footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <!-- Menu de navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="formations.html">Formations</a></li>
+            <li><a href="campus.html">Campus</a></li>
+            <li><a href="actualites.html">Actualités</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main>
+        <h1>Nos Formations</h1>
+
+        <table>
+            <caption>Liste des formations proposées à la FPT de Taza</caption>
+            <thead>
+                <tr>
+                    <th>Intitulé</th>
+                    <th>Niveau</th>
+                    <th>Département</th>
+                    <th>Programme (PDF)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sciences des données</td>
+                    <td>Licence</td>
+                    <td>Informatique</td>
+                    <td><a href="Depliant-Sciences-des-Donnees-v1-1.pdf" target="_blank">Voir le PDF</a></td>
+                </tr>
+                <tr>
+                    <td>Mathématiques appliquées</td>
+                    <td>Master</td>
+                    <td>Mathématiques</td>
+                    <td><a href="Filiere-Mathematiques-Appliquees-Modelisation-et-calcul-scientifique-1.pdf" target="_blank">Voir le PDF</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        © 2025 | 
+        <a href="https://www.usmba.ac.ma" target="_blank" rel="noopener">USMBA</a> | 
+        <a href="#top">Retour en haut</a>
+    </footer>
+
+</body>
+</html>
+
